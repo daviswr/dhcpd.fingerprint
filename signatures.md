@@ -78,18 +78,19 @@ Verified or at least researched (codenames, OUIs, etc) device signatures and the
 | Apple iOS 18.2 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
 | Apple iOS 18.6.2 - iPhone SE G2  | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
 | Apple iOS 18.7 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
-| Apple iOS 26.2 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple iOS 26.3 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple iOS 26.6 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple iOS 26.7 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
+| Apple iOS 26.2 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple iOS 26.3 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple iOS 26.6 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple iOS 26.7 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple iOS 27.3 - iPhone SE G2    | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
 | Apple tvOS 16.0 - AppleTV HD     | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
 | Apple tvOS 17.0 - AppleTV HD     | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
 | Apple tvOS 18.1 - AppleTV HD     | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
 | Apple tvOS 18.2 - AppleTV HD     | `1:79:3:6:f:6c:72:77:fc`    |               | Apple iOS 15 - 18 |
-| Apple tvOS 26.0 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple tvOS 26.3 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple tvOS 26.3 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
-| Apple tvOS 26.6 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26      |
+| Apple tvOS 26.0 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple tvOS 26.3 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple tvOS 26.3 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
+| Apple tvOS 26.6 - AppleTV HD     | `1:79:3:6:f:6c:72:77:a2:fc` |               | Apple iOS 26 - 27 |
 
 ### Apple AirPort
 | **Device/OS**               | **PRL**                                  | **Vendor ID** | **Client Class**             |
